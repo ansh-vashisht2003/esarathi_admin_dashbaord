@@ -56,30 +56,6 @@ This project provides real-time insights, interactive charts, and powerful manag
 
 ---
 
-## 📂 Project Structure
-
-Admin_dashboard_esarathi/
-│
-├── backend/
-│ ├── models/
-│ ├── routes/
-│ ├── controllers/
-│ ├── server.js
-│ └── .env
-│
-├── frontend/
-│ ├── src/
-│ │ ├── pages/
-│ │ ├── components/
-│ │ └── App.js
-│ └── package.json
-│
-├── seed_fake_data.py
-└── README.md
-
-
----
-
 ## 🚀 Installation & Setup
 
 ### 1️⃣ Clone the Repository
@@ -89,6 +65,4 @@ git clone https://github.com/YOUR_USERNAME/Admin_dashboard_esarathi.git
 cd Admin_dashboard_esarathi
 
 
-
-## 📂 Project Structure
 
