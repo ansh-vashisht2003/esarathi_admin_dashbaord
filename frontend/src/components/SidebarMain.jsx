@@ -14,7 +14,7 @@ return (
 <div className={linkClass}>Captains</div>
 </nav>
 </div>
-<div className="text-xs text-gray-500">© E-Saarathi</div>
+<div className="text-xs text-gray-500">© E-Sarathi</div>
 </aside>
 )
 }

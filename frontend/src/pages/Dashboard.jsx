@@ -213,7 +213,7 @@ export default function Dashboard() {
         {/* ================= TOPBAR ================= */}
         <header className="bg-white shadow-sm px-8 py-4 flex justify-between items-center border-b border-green-200 sticky top-0 z-10">
           <h1 className="text-xl font-semibold text-green-700 tracking-wide">
-            E-Saarathi Analytics Dashboard
+            E-Sarathi Analytics Dashboard
           </h1>
           <button className="text-sm font-medium text-green-700 hover:text-green-900">
             Logout
